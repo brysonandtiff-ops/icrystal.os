@@ -1,5 +1,21 @@
 # iCrystal.OS
 
+<!-- SIRE-FLEET-STATUS:BEGIN -->
+## Current status (5 Dec 2026)
+
+_This section is generated from the repository and from a cloud capture run. It replaces older status text and is not a release certificate._
+
+| Item | Status |
+|---|---|
+| Latest commit on `main` | `c6ae6ce` (2026-09-27): docs: remove stale Vercel claims and clarify deployment truth |
+| Stack | react + vite |
+| Version (package.json) | 0.0.0 |
+| Cloud capture | `icrystal.os`: Chromium phone-size (412×915) walkthrough 22 s + 4 screenshots; page errors 0, console errors 4 |
+| Evidence files | Owner's private Google Drive folder *S.I.R.E. Fleet Evidence 2026-12-05*; SHA-256 hashes listed in the manifest there |
+| Real-phone test (Android 17) | NOT RUN: still needs the owner's phone |
+| Release | HOLD |
+<!-- SIRE-FLEET-STATUS:END -->
+
 > iNaturalist for the mineral world — identify, collect, and map crystal specimens with AI assistance.
 
 iCrystal.OS is a browser-native Progressive Web App (PWA) where rockhounds log finds, get AI-assisted mineral identification, and build a personal specimen collection on a shared community map.
